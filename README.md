@@ -4,7 +4,9 @@ A native Android (Kotlin + Jetpack Compose) offline Islamic prayer guide featuri
 
 ## Quick Overview
 - **App Name:** Complete Namaz (`Complete Namaz: Islamic Guide` for Play Store)
-- **Package Name (`applicationId`):** `com.completenamaz.islamicguide`
+- **Developer:** Wren Developer
+- **Support Email:** `zakaking436@gmail.com`
+- **Package Name (`applicationId`):** `com.wrendeveloper.completenamaz`
 - **Tech Stack:** Kotlin • Jetpack Compose • Material 3 • Navigation Compose • DataStore Preferences • On-device `TextToSpeech`
 - **Permissions Requested:** **ZERO** (no `INTERNET`, no runtime permissions; verified via Robolectric test)
 - **Bundled Offline Fonts:** `Amiri` (Arabic Naskh), `Noto Nastaliq Urdu`, `Playfair Display`, `Plus Jakarta Sans`
@@ -13,6 +15,7 @@ A native Android (Kotlin + Jetpack Compose) offline Islamic prayer guide featuri
 ```text
 CompleteNamaz/
 ├── app/                                  # Complete Android Studio app module (source, res, assets, tests)
+├── Signing_Keys/                         # Upload keystore (.jks), SHA-256 certificate info & Gradle signing ref
 ├── Google_Play_Release/                  # Ready-to-upload Play Console kit (SORTED)
 │   ├── README_PLAY_CONSOLE_GUIDE.md      # Exact step-by-step Play Console clicks & selections
 │   ├── 01_App_Icon/                      # ic_play_store_512.png (512×512 PNG)
@@ -21,13 +24,12 @@ CompleteNamaz/
 │   ├── 04_Store_Text/                    # Copy-paste short/full descriptions & release notes
 │   ├── 05_Privacy_And_Policy/            # Privacy Policy & exact Data Safety form answers
 │   └── 06_Scholarly_Review/              # Qualified Islamic scholar review checklist
-├── Release/                              # Build & signing folders (SORTED)
+├── Release/                              # Build outputs (SORTED)
 │   ├── README_BUILD_AND_SIGN.md          # Keystore, signing & Play upload instructions
-│   ├── 01_Debug_Testing/                 # CompleteNamaz-debug.apk (28 MB) & .aab (22 MB)
-│   ├── 02_Signed_Release_AAB/            # Place final signed release .aab here
-│   ├── 03_Signed_Release_APK/            # Place final signed release .apk here
-│   ├── 04_Upload_Keystore/               # Keep your private .jks safely here (never commit!)
-│   └── 05_R8_Mapping/                    # Place release mapping.txt here
+│   ├── 01_Debug_Testing/                 # CompleteNamaz-debug.apk & .aab
+│   ├── 02_Signed_Release_AAB/            # Signed CompleteNamaz-release.aab (Play Console upload)
+│   ├── 03_Signed_Release_APK/            # Signed CompleteNamaz-release.apk (direct install)
+│   └── 05_R8_Mapping/                    # Mapping folder (if R8 minify enabled)
 └── README.md                             # You are here
 ```
 

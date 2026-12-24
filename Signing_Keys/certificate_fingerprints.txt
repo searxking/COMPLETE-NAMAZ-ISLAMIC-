@@ -1,0 +1,9 @@
+Alias name: upload
+Entry type: PrivateKeyEntry
+Owner: CN=Wren Developer, OU=Mobile Apps, O=Wren Developer, L=Lahore, ST=Punjab, C=PK
+Issuer: CN=Wren Developer, OU=Mobile Apps, O=Wren Developer, L=Lahore, ST=Punjab, C=PK
+Valid from: Thu Dec 24 20:52:15 UTC 2026 until: Mon May 11 20:52:15 UTC 2054
+	 SHA1: 1D:E3:92:1D:95:11:D8:A2:4C:97:10:D4:4E:2B:CB:53:9C:22:01:5E
+	 SHA256: 9A:32:58:C2:D1:A2:6A:11:A5:24:B7:8B:04:F5:8D:D6:1C:33:2A:01:A7:58:90:60:0F:08:F2:B2:2C:F4:45:C7
+Signature algorithm name: SHA384withRSA
+Subject Public Key Algorithm: 2048-bit RSA key

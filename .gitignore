@@ -17,3 +17,7 @@ local.properties
 .env
 debug.keystore
 .android-preview/
+*.jks
+*.keystore
+Signing_Keys/*.jks
+Release/04_Upload_Keystore/*.jks

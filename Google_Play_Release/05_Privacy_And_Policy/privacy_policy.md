@@ -1,9 +1,11 @@
 # Privacy Policy — Complete Namaz: Islamic Guide
 
 **Effective Date:** December 24, 2026
-**Package Name:** `com.completenamaz.islamicguide`
+**Developer:** Wren Developer
+**Package Name:** `com.wrendeveloper.completenamaz`
+**Contact Email:** zakaking436@gmail.com
 
-Complete Namaz: Islamic Guide ("the App") is built to work **100% offline with zero data collection**.
+Complete Namaz: Islamic Guide ("the App") is built by **Wren Developer** to work **100% offline with zero data collection**.
 
 ## 1. Permissions
 Based on our final merged manifest audit, the App requests **zero Android system or runtime permissions**. In particular, it does **not** request `INTERNET`, `ACCESS_NETWORK_STATE`, `CAMERA`, `RECORD_AUDIO`, `LOCATION`, `STORAGE`, `CONTACTS`, `PHONE`, or `NOTIFICATIONS`.
@@ -21,6 +23,4 @@ The optional speaker buttons invoke your device's own built-in Android Text-to-S
 Because the App collects zero data from any user and contains zero ads or external links, it does not knowingly gather personal information from children.
 
 ## 6. Changes & Contact
-If this policy is ever updated, the revised effective date will appear above. For questions, contact: `[YOUR_SUPPORT_EMAIL@example.com]`.
-
-*(Replace the placeholder email above before hosting this file publicly on HTTPS for Play Console.)*
+If this policy is ever updated, the revised effective date will appear above. For any questions or support, please contact **Wren Developer** at: **zakaking436@gmail.com**.

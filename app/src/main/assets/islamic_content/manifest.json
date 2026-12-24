@@ -1,6 +1,8 @@
 {
   "appName": "Complete Namaz – Islamic Guide",
-  "packageName": "com.completenamaz.islamicguide",
+  "developer": "Wren Developer",
+  "contactEmail": "zakaking436@gmail.com",
+  "packageName": "com.wrendeveloper.completenamaz",
   "jurisprudence": "Hanafi (with comparative notes)",
   "offline": true,
   "requiresInternet": false,

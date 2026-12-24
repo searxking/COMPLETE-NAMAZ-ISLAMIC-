@@ -1,6 +1,6 @@
 # Google Play Console — Step-by-Step Upload Guide
 
-Follow these exact steps in order when publishing **Complete Namaz: Islamic Guide** (`com.completenamaz.islamicguide`) on Google Play Console.
+Follow these exact steps in order when publishing **Complete Namaz: Islamic Guide** (`com.wrendeveloper.completenamaz`) by **Wren Developer** on Google Play Console.
 
 ---
 
@@ -59,7 +59,7 @@ Go to **Grow users → Store presence → Store settings**:
 - **App or game:** `App`
 - **Category:** `Books & Reference` (or `Education`)
 - **Tags (optional, pick up to 5):** `Reference`, `Education`, `Spirituality` (if available)
-- **Contact email:** Enter your public support email (mandatory).
+- **Contact email:** `zakaking436@gmail.com`
 
 ---
 

@@ -1,59 +1,51 @@
 # Release Build, Keystore & Signing Guide
 
+**App Name:** Complete Namaz – Islamic Guide  
+**Package Name:** `com.wrendeveloper.completenamaz`  
+**Developer:** Wren Developer (`zakaking436@gmail.com`)
+
 ## Folder Map (Sorted & Clean)
 
 | Folder | Purpose |
 |---|---|
-| `01_Debug_Testing/` | Ready-to-install `CompleteNamaz-debug.apk` (28 MB) & `CompleteNamaz-debug.aab` (22 MB) for **testing only** (NOT for Play Store upload!) |
-| `02_Signed_Release_AAB/` | Place your final **signed release `.aab`** here (upload this to Play Console) |
-| `03_Signed_Release_APK/` | Place your final **signed release `.apk`** here (direct sideload backup) |
-| `04_Upload_Keystore/` | Place your private `complete-namaz-upload.jks` safely here (**NEVER share or push to Git!**) |
-| `05_R8_Mapping/` | Place `mapping.txt` here after release build (for debugging crashes) |
+| `Release/01_Debug_Testing/` | `CompleteNamaz-debug.apk` & `CompleteNamaz-debug.aab` for **testing only** (NOT for Play Store upload) |
+| `Release/02_Signed_Release_AAB/` | **Signed release `CompleteNamaz-release.aab`** — upload this file to Google Play Console |
+| `Release/03_Signed_Release_APK/` | **Signed release `CompleteNamaz-release.apk`** — direct install / sideload backup |
+| `Release/05_R8_Mapping/` | Place `mapping.txt` here if R8/minify is enabled later |
+| `Signing_Keys/` | Private upload keystore (`wren-completenamaz-upload.jks`), `signing_config_reference.kts`, `certificate_fingerprints.txt`, and `README_SIGNING_KEYS.md` |
+
+> **Security Note:** `.jks` and `.keystore` files are ignored by `.gitignore`. Never commit or share your keystore or password publicly.
 
 ---
 
-## Option A — Export Signed APK/AAB from AI Studio (Easiest)
-Use the **Settings / Export** menu inside Google AI Studio to generate and download your signed APK/AAB directly.
+## Build & Sign Commands (Local / CI)
 
-## Option B — Build & Sign Locally in Android Studio / Terminal
-
-### 1. Create Your Upload Keystore (`.jks`) — One Time Only
+### 1. Set Signing Credentials via Environment Variables (Never Hardcode!)
 ```bash
-keytool -genkeypair -v \
-  -keystore Release/04_Upload_Keystore/complete-namaz-upload.jks \
-  -alias upload \
-  -keyalg RSA \
-  -keysize 2048 \
-  -validity 10000
-```
-Back up this `.jks` file and password safely in 2 separate secure places!
-
-### 2. Get SHA-256 Fingerprint
-```bash
-keytool -list -v \
-  -keystore Release/04_Upload_Keystore/complete-namaz-upload.jks \
-  -alias upload
-```
-
-### 3. Set Signing Credentials via Environment Variables (Never Hardcode!)
-```bash
-export KEYSTORE_PATH="$PWD/Release/04_Upload_Keystore/complete-namaz-upload.jks"
+export KEYSTORE_PATH="$PWD/Signing_Keys/wren-completenamaz-upload.jks"
 export STORE_PASSWORD="<your-secure-store-password>"
-export KEY_PASSWORD="<your-secure-key-password>"
+export KEY_PASSWORD="<your-key-password>"
 ```
 
-### 4. Generate Signed Release `.aab` and `.apk`
+### 2. Generate Signed Release `.aab` and `.apk`
 ```bash
 ./gradlew :app:bundleRelease :app:assembleRelease
 ```
 Then copy outputs into the sorted folders:
 ```bash
-cp app/build/outputs/bundle/release/app-release.aab Release/02_Signed_Release_AAB/
-cp app/build/outputs/apk/release/app-release.apk Release/03_Signed_Release_APK/
+cp app/build/outputs/bundle/release/app-release.aab Release/02_Signed_Release_AAB/CompleteNamaz-release.aab
+cp app/build/outputs/apk/release/app-release.apk Release/03_Signed_Release_APK/CompleteNamaz-release.apk
 ```
 
-### 5. Verify Zero Permissions Before Upload
+### 3. Verify Keystore Fingerprint (SHA-256)
+```bash
+keytool -list -v \
+  -keystore Signing_Keys/wren-completenamaz-upload.jks \
+  -alias upload
+```
+
+### 4. Verify Zero Permissions Before Upload
 ```bash
 grep -E "uses-permission" app/build/intermediates/merged_manifest/release/processReleaseMainManifest/AndroidManifest.xml
 ```
-Only AndroidX's internal `DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION` should appear — **NO** `INTERNET` or any system/runtime permission.
+Only AndroidX's internal `com.wrendeveloper.completenamaz.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION` should appear — **NO** `INTERNET` or any system/runtime permission.

@@ -195,7 +195,7 @@ fun SettingsScreen(
                         color = MaterialTheme.colorScheme.onSurface
                     )
                     Text(
-                        text = "Version ${BuildConfig.VERSION_NAME} (Code ${BuildConfig.VERSION_CODE})\nPackage: ${BuildConfig.APPLICATION_ID}\nMethod: Hanafi Jurisprudence (with comparative school notes)\nScholarly Review: Recommended prior to final public distribution.",
+                        text = "Developer: Wren Developer\nContact: zakaking436@gmail.com\nVersion ${BuildConfig.VERSION_NAME} (Code ${BuildConfig.VERSION_CODE})\nPackage: ${BuildConfig.APPLICATION_ID}\nMethod: Hanafi Jurisprudence (with comparative school notes)\nScholarly Review: Recommended prior to final public distribution.",
                         style = MaterialTheme.typography.bodySmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
