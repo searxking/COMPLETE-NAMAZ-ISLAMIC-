@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Complete Namaz</string>
+    <string name="app_full_title">Complete Namaz – Islamic Guide</string>
+    <string name="app_tagline">100% Offline • Zero Permissions • Hanafi Method</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_namaz">Namaz</string>
+    <string name="nav_kalmas">Kalmas</string>
+    <string name="nav_duas">Duas</string>
+    <string name="nav_tasbeeh">Tasbeeh</string>
+
+    <!-- Accessibility / Content Descriptions -->
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_settings">Open Settings</string>
+    <string name="cd_favorites">Open Favorites</string>
+    <string name="cd_bookmark_add">Add to favorites</string>
+    <string name="cd_bookmark_remove">Remove from favorites</string>
+    <string name="cd_hero_mosque">Serene mosque courtyard viewed through carved marble arch</string>
+    <string name="cd_onboarding_mat">Emerald velvet prayer mat with gold geometric embroidery</string>
+    <string name="cd_kalma_medallion">Gold eight-pointed Islamic geometric medallion</string>
+    <string name="cd_wuzu_fountain">Tranquil marble ablution fountain with rippling water</string>
+    <string name="cd_tasbeeh_tap">Tap to increment Tasbeeh counter</string>
+    <string name="cd_tasbeeh_reset">Reset Tasbeeh counter</string>
+    <string name="cd_search">Search content</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_next">Next</string>
+    <string name="cd_previous">Previous</string>
+</resources>

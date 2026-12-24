@@ -1,0 +1,277 @@
+package com.example.data
+
+import com.example.domain.model.NamazPosture
+import com.example.domain.model.NamazRuling
+import com.example.domain.model.NamazStep
+
+/**
+ * Verified step-by-step Namaz sequence following Hanafi jurisprudence.
+ * Explanatory posture guidance clearly differentiates men's and women's Sunnah postures.
+ */
+object NamazStepsData {
+
+    val allSteps: List<NamazStep> = listOf(
+        NamazStep(
+            id = "niyyat",
+            stepNumber = 1,
+            title = "Niyyat (Intention)",
+            urduTitle = "نیت",
+            posture = NamazPosture.NIYYAT,
+            ruling = NamazRuling.FARD,
+            arabic = "نَوَيْتُ أَنْ أُصَلِّيَ لِلَّهِ تَعَالَىٰ",
+            romanUrdu = "Niyyat dil ke irade ka naam hai. Zaban se kehna zaroori nahi, magar mustahab hai.",
+            urdu = "نماز کی نیت دل کے ارادے کا نام ہے۔ فرض، واجب یا سنت، رکعتوں کی تعداد اور قبلہ رخ ہو کر اللہ تعالیٰ کے لیے نماز پڑھنے کا ارادہ کریں۔",
+            english = "Stand cleanly facing the Qiblah. Intention resides in the heart—specify which prayer, whether it is Farz/Wajib/Sunnah/Nafl, and the number of rakats, purely for Allah.",
+            instructionMen = "Stand upright facing the Qiblah with feet roughly four fingers apart, toes pointing straight toward the Qiblah. Focus eyes calmly at the spot of prostration (Sajdah).",
+            instructionWomen = "Stand upright facing the Qiblah with feet kept close together. Focus eyes calmly at the spot of prostration (Sajdah).",
+            reference = "Sahih al-Bukhari 1 (Actions are by intentions); Nur al-Idah"
+        ),
+        NamazStep(
+            id = "takbeer_tahreema",
+            stepNumber = 2,
+            title = "Takbeer-e-Tahreema",
+            urduTitle = "تکبیر تحریمہ",
+            posture = NamazPosture.TAKBEER_STAND,
+            ruling = NamazRuling.FARD,
+            arabic = "اللَّهُ أَكْبَرُ",
+            romanUrdu = "Allahu Akbar",
+            urdu = "اللہ سب سے بڑا ہے۔",
+            english = "Allah is the Greatest.",
+            instructionMen = "Raise both open hands up to the earlobes with palms facing the Qiblah and fingers naturally relaxed (neither tightly pressed nor excessively spread). Say 'Allahu Akbar' to enter the prayer.",
+            instructionWomen = "Raise both hands up to shoulder level only (without lifting them out of the scarf/chadar), palms facing the Qiblah and fingers kept naturally together. Say 'Allahu Akbar'.",
+            reference = "Sahih Muslim 391; Sunan Abi Dawud 749; Al-Hidayah"
+        ),
+        NamazStep(
+            id = "sana",
+            stepNumber = 3,
+            title = "Sana (Opening Praise)",
+            urduTitle = "ثناء",
+            posture = NamazPosture.QIYAM_FOLDED,
+            ruling = NamazRuling.SUNNAH,
+            arabic = "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ، وَتَبَارَكَ اسْمُكَ، وَتَعَالَىٰ جَدُّكَ، وَلَا إِلٰهَ غَيْرُكَ",
+            romanUrdu = "Subhanaka Allahumma wa bihamdika, wa tabarakasmuka, wa ta'ala jadduka, wa la ilaha ghairuk.",
+            urdu = "اے اللہ! میں تیری پاکی بیان کرتا ہوں اور تیری تعریف کرتا ہوں، تیرا نام بڑا بابرکت ہے، تیری شان بہت بلند ہے اور تیرے سوا کوئی معبود نہیں۔",
+            english = "Glory be to You, O Allah, and all praise is Yours. Blessed is Your Name, exalted is Your Majesty, and there is no deity worthy of worship besides You.",
+            instructionMen = "Immediately fold hands below the navel: place the right palm over the back of the left hand, grasping the left wrist with the thumb and little finger while resting the remaining three fingers along the forearm.",
+            instructionWomen = "Place the right hand softly over the back of the left hand on the chest (without grasping the wrist). Recite Sana quietly in the first rakat only.",
+            reference = "Sunan Abi Dawud 775; Jami at-Tirmidhi 243"
+        ),
+        NamazStep(
+            id = "taawwuz",
+            stepNumber = 4,
+            title = "Ta'awwuz (Seeking Refuge)",
+            urduTitle = "تعوذ",
+            posture = NamazPosture.QIYAM_FOLDED,
+            ruling = NamazRuling.SUNNAH,
+            arabic = "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
+            romanUrdu = "A'udhu billahi minash-shaytanir-rajeem.",
+            urdu = "میں پناہ مانگتا ہوں اللہ کی شیطان مردود سے۔",
+            english = "I seek refuge in Allah from Shaytan, the accursed.",
+            instructionMen = "Recite silently before Surah Al-Fatihah in the first rakat only, keeping eyes fixed on the Sajdah spot.",
+            instructionWomen = "Recite silently before Surah Al-Fatihah in the first rakat only, keeping hands lightly on the chest.",
+            reference = "Surah An-Nahl 16:98; Nur al-Idah"
+        ),
+        NamazStep(
+            id = "tasmiyah",
+            stepNumber = 5,
+            title = "Tasmiyah (Bismillah)",
+            urduTitle = "تسمیہ",
+            posture = NamazPosture.QIYAM_FOLDED,
+            ruling = NamazRuling.SUNNAH,
+            arabic = "بِسْمِ اللَّهِ الرَّحْمٰنِ الرَّحِيمِ",
+            romanUrdu = "Bismillahir-Rahmanir-Raheem.",
+            urdu = "شروع اللہ کے نام سے جو بڑا مہربان نہایت رحم والا ہے۔",
+            english = "In the name of Allah, the Most Gracious, the Most Merciful.",
+            instructionMen = "Recite silently before Surah Al-Fatihah in every rakat.",
+            instructionWomen = "Recite silently before Surah Al-Fatihah in every rakat.",
+            reference = "Sahih Muslim 399 (Hanafi quiet recitation position)"
+        ),
+        NamazStep(
+            id = "surah_fatihah",
+            stepNumber = 6,
+            title = "Surah Al-Fatihah",
+            urduTitle = "سورہ فاتحہ",
+            posture = NamazPosture.QIYAM_FOLDED,
+            ruling = NamazRuling.WAJIB,
+            arabic = "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ ﴿١﴾ الرَّحْمٰنِ الرَّحِيمِ ﴿٢﴾ مَالِكِ يَوْمِ الدِّينِ ﴿٣﴾ إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ ﴿٤﴾ اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ ﴿٥﴾ صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ ﴿٦﴾",
+            romanUrdu = "Alhamdu lillahi Rabbil-'alameen. Ar-Rahmanir-Raheem. Maliki yawmid-deen. Iyyaka na'budu wa iyyaka nasta'een. Ihdinas-siratal-mustaqeem. Siratal-ladheena an'amta 'alayhim, ghayril-maghdubi 'alayhim wa lad-dalleen. (Ameen softly)",
+            urdu = "سب تعریفیں اللہ کے لیے ہیں جو تمام جہانوں کا پالنے والا ہے، بڑا مہربان نہایت رحم والا ہے، بدلے کے دن کا مالک ہے۔ ہم تیری ہی عبادت کرتے ہیں اور تجھی سے مدد مانگتے ہیں۔ ہمیں سیدھا راستہ دکھا، ان لوگوں کا راستہ جن پر تو نے انعام کیا، نہ ان کا جن پر غضب ہوا اور نہ گمراہوں کا۔",
+            english = "All praise is due to Allah, Lord of all worlds. The Most Gracious, the Most Merciful. Master of the Day of Judgment. You alone we worship, and You alone we ask for help. Guide us along the straight path—the path of those You have blessed, not of those who incurred anger, nor of those who went astray.",
+            instructionMen = "Recite in every rakat when praying alone (and when leading as Imam). End with 'Ameen' softly per the Hanafi school. Note: In the Shafi'i school, Fatihah is Fard and Ameen is recited aloud in audible prayers.",
+            instructionWomen = "Recite softly in all prayers (women do not recite aloud). End with 'Ameen' softly.",
+            reference = "Surah Al-Fatihah 1:1–7; Sahih al-Bukhari 756"
+        ),
+        NamazStep(
+            id = "additional_surah",
+            stepNumber = 7,
+            title = "Additional Surah (e.g. Al-Ikhlas)",
+            urduTitle = "ضمِ سورۃ (مثلاً سورۃ الاخلاص)",
+            posture = NamazPosture.QIYAM_FOLDED,
+            ruling = NamazRuling.WAJIB,
+            arabic = "بِسْمِ اللَّهِ الرَّحْمٰنِ الرَّحِيمِ\nقُلْ هُوَ اللَّهُ أَحَدٌ ﴿١﴾ اللَّهُ الصَّمَدُ ﴿٢﴾ لَمْ يَلِدْ وَلَمْ يُولَدْ ﴿٣﴾ وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ ﴿٤﴾",
+            romanUrdu = "Qul huwallahu Ahad. Allahus-Samad. Lam yalid wa lam yoolad. Wa lam yakun lahu kufuwan ahad.",
+            urdu = "کہہ دیجیے: وہ اللہ ایک ہے۔ اللہ بے نیاز ہے۔ نہ اس نے کسی کو جنا اور نہ وہ کسی سے جنا گیا۔ اور نہ کوئی اس کا ہمسر ہے۔",
+            english = "Say: He is Allah, the One. Allah, the Eternal Refuge. He neither begets nor is born, nor is there to Him any equivalent.",
+            instructionMen = "Recite at least one short Surah (or three short ayahs / one long ayah) after Surah Al-Fatihah in the first two rakats of Farz, and in every rakat of Witr, Sunnah, and Nafl.",
+            instructionWomen = "Recite softly after Surah Al-Fatihah in the first two rakats of Farz, and in every rakat of Witr, Sunnah, and Nafl.",
+            reference = "Surah Al-Ikhlas 112:1–4; Al-Hidayah (Hanafi Wajib)"
+        ),
+        NamazStep(
+            id = "ruku",
+            stepNumber = 8,
+            title = "Ruku (Bowing)",
+            urduTitle = "رکوع",
+            posture = NamazPosture.RUKU,
+            ruling = NamazRuling.FARD,
+            arabic = "سُبْحَانَ رَبِّيَ الْعَظِيمِ",
+            romanUrdu = "Subhana Rabbiyal-'Azeem",
+            urdu = "پاک ہے میرا پروردگار بڑی عظمت والا۔",
+            english = "Glory be to my Lord, the Most Great.",
+            instructionMen = "Say 'Allahu Akbar' while bowing down. Keep back and head straight and level, legs straight, grip knees firmly with fingers spread apart, elbows kept away from sides. Keep gaze between feet and recite the tasbeeh 3 times (odd number).",
+            instructionWomen = "Say 'Allahu Akbar' while bowing moderately—just enough so hands reach the knees. Keep knees slightly bent, fingers together resting lightly on knees (do not grasp), and keep elbows tucked close to the sides.",
+            repeatCount = "3× (minimum odd: 3, 5, or 7)",
+            reference = "Sahih Muslim 772; Sunan Abi Dawud 870"
+        ),
+        NamazStep(
+            id = "qaumah",
+            stepNumber = 9,
+            title = "Qaumah (Standing after Ruku)",
+            urduTitle = "قومہ",
+            posture = NamazPosture.QAUMAH,
+            ruling = NamazRuling.WAJIB,
+            arabic = "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ\nرَبَّنَا وَلَكَ الْحَمْدُ",
+            romanUrdu = "Sami'Allahu liman hamidah.\nRabbana wa lakal-hamd.",
+            urdu = "اللہ نے اس کی سن لی جس نے اس کی تعریف کی۔\nاے ہمارے پروردگار! سب تعریفیں تیرے ہی لیے ہیں۔",
+            english = "Allah hears the one who praises Him.\nOur Lord, to You belongs all praise.",
+            instructionMen = "Rise upright calmly saying 'Sami'Allahu liman hamidah', arms resting naturally at the sides. Once fully upright (Ta'deel-e-Arkan), say 'Rabbana wa lakal-hamd'. (When following an Imam, say only 'Rabbana wa lakal-hamd'.)",
+            instructionWomen = "Rise upright calmly with hands resting at sides, pausing briefly in complete stillness while reciting the praise.",
+            reference = "Sahih al-Bukhari 789; Sahih Muslim 392"
+        ),
+        NamazStep(
+            id = "sajdah_1",
+            stepNumber = 10,
+            title = "First Sajdah (Prostration)",
+            urduTitle = "پہلا سجدہ",
+            posture = NamazPosture.SAJDAH,
+            ruling = NamazRuling.FARD,
+            arabic = "سُبْحَانَ رَبِّيَ الْأَعْلَىٰ",
+            romanUrdu = "Subhana Rabbiyal-A'la",
+            urdu = "پاک ہے میرا پروردگار سب سے بلند۔",
+            english = "Glory be to my Lord, the Most High.",
+            instructionMen = "Say 'Allahu Akbar' descending knees first, then hands, then nose, then forehead firmly on the ground. Keep fingers together pointing toward Qiblah, elbows lifted off the floor and away from thighs, belly off thighs, and toes curled facing Qiblah.",
+            instructionWomen = "Descend gently saying 'Allahu Akbar'. Draw the body compactly together: keep elbows resting on the ground beside the ribs, stomach close to the thighs, and feet turned outward to the right side flat on the ground.",
+            repeatCount = "3× (minimum odd: 3, 5, or 7)",
+            reference = "Sahih al-Bukhari 812; Sunan Abi Dawud 870"
+        ),
+        NamazStep(
+            id = "jalsa",
+            stepNumber = 11,
+            title = "Jalsa (Sitting between Sajdahs)",
+            urduTitle = "جلسہ",
+            posture = NamazPosture.JALSA,
+            ruling = NamazRuling.WAJIB,
+            arabic = "رَبِّ اغْفِرْ لِي",
+            romanUrdu = "Rabbighfir li (optional Sunnah dua between prostrations).",
+            urdu = "اے میرے رب! مجھے بخش دے۔",
+            english = "My Lord, forgive me.",
+            instructionMen = "Say 'Allahu Akbar' and sit up calmly on the flat left foot while keeping the right foot upright with toes facing Qiblah. Rest palms flat on the thighs near the knees. Pause in stillness for at least the duration of one SubhanAllah.",
+            instructionWomen = "Sit calmly with both legs tucked neatly out to the right side (Tawarruk posture), resting on the left hip. Place hands lightly on the thighs with fingers together.",
+            reference = "Sunan Abi Dawud 850; Sahih al-Bukhari 828"
+        ),
+        NamazStep(
+            id = "sajdah_2",
+            stepNumber = 12,
+            title = "Second Sajdah (Prostration)",
+            urduTitle = "دوسرا سجدہ",
+            posture = NamazPosture.SAJDAH,
+            ruling = NamazRuling.FARD,
+            arabic = "سُبْحَانَ رَبِّيَ الْأَعْلَىٰ",
+            romanUrdu = "Subhana Rabbiyal-A'la",
+            urdu = "پاک ہے میرا پروردگار سب سے بلند۔",
+            english = "Glory be to my Lord, the Most High.",
+            instructionMen = "Say 'Allahu Akbar' and perform the second prostration identically to the first. Ensure nose, forehead, both palms, both knees, and toes of both feet touch the ground firmly.",
+            instructionWomen = "Say 'Allahu Akbar' and perform the second compact prostration identically to the first. This completes one full rakat.",
+            repeatCount = "3× (minimum odd: 3, 5, or 7)",
+            reference = "Sahih al-Bukhari 812; Nur al-Idah"
+        ),
+        NamazStep(
+            id = "tashahhud",
+            stepNumber = 13,
+            title = "Qa'dah & Tashahhud (Attahiyyat)",
+            urduTitle = "قعدہ اور تشہد (التحیات)",
+            posture = NamazPosture.TASHAHHUD,
+            ruling = NamazRuling.WAJIB,
+            arabic = "التَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ، السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ، السَّلَامُ عَلَيْنَا وَعَلَىٰ عِبَادِ اللَّهِ الصَّالِحِينَ، أَشْهَدُ أَنْ لَّا إِلٰهَ إِلَّا اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ",
+            romanUrdu = "At-tahiyyatu lillahi was-salawatu wat-tayyibat. As-salamu 'alayka ayyuhan-Nabiyyu wa rahmatullahi wa barakatuh. As-salamu 'alayna wa 'ala 'ibadillahis-saliheen. Ash-hadu an la ilaha illallahu wa ash-hadu anna Muhammadan 'abduhu wa Rasuluh.",
+            urdu = "تمام قولی، بدنی اور مالی عبادتیں اللہ ہی کے لیے ہیں۔ اے نبی! آپ پر سلام ہو اور اللہ کی رحمتیں اور برکتیں ہوں۔ ہم پر اور اللہ کے نیک بندوں پر سلام ہو۔ میں گواہی دیتا ہوں کہ اللہ کے سوا کوئی معبود نہیں اور میں گواہی دیتا ہوں کہ محمد ﷺ اس کے بندے اور رسول ہیں۔",
+            english = "All compliments, prayers, and pure deeds belong to Allah. Peace be upon you, O Prophet, and the mercy of Allah and His blessings. Peace be upon us and upon the righteous servants of Allah. I bear witness that there is no deity worthy of worship except Allah, and I bear witness that Muhammad is His servant and Messenger.",
+            instructionMen = "Sit calmly in the 2nd rakat (Qa'dah Ula — Wajib) and final rakat (Qa'dah Akhirah — Fard). Look at the lap. At 'La ilaha', form a ring with the thumb and middle finger and raise the right index finger briefly, lowering it at 'illallah'.",
+            instructionWomen = "Sit with both feet resting outward toward the right side, hands placed softly on thighs with fingers together. Raise the right index finger at 'La ilaha' and lower it at 'illallah'.",
+            reference = "Sahih al-Bukhari 831; Sahih Muslim 402"
+        ),
+        NamazStep(
+            id = "durood_ibrahimi",
+            stepNumber = 14,
+            title = "Durood-e-Ibrahimi",
+            urduTitle = "درود ابراہیمی",
+            posture = NamazPosture.TASHAHHUD,
+            ruling = NamazRuling.SUNNAH,
+            arabic = "اللَّهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ وَعَلَىٰ آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَىٰ إِبْرَاهِيمَ وَعَلَىٰ آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَّجِيدٌ.\nاللَّهُمَّ بَارِكْ عَلَىٰ مُحَمَّدٍ وَعَلَىٰ آلِ مُحَمَّدٍ، كَمَا بَارَكْتَ عَلَىٰ إِبْرَاهِيمَ وَعَلَىٰ آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَّجِيدٌ",
+            romanUrdu = "Allahumma salli 'ala Muhammadin wa 'ala ali Muhammad, kama sallayta 'ala Ibraheema wa 'ala ali Ibraheem, innaka Hameedum-Majeed. Allahumma barik 'ala Muhammadin wa 'ala ali Muhammad, kama barakta 'ala Ibraheema wa 'ala ali Ibraheem, innaka Hameedum-Majeed.",
+            urdu = "اے اللہ! محمد ﷺ پر اور ان کی آل پر رحمت نازل فرما جیسے تو نے ابراہیمؑ اور ان کی آل پر رحمت نازل فرمائی، بے شک تو تعریف کے لائق اور بزرگی والا ہے۔ اے اللہ! محمد ﷺ پر اور ان کی آل پر برکت نازل فرما جیسے تو نے ابراہیمؑ اور ان کی آل پر برکت نازل فرمائی، بے شک تو تعریف کے لائق اور بزرگی والا ہے۔",
+            english = "O Allah, send peace upon Muhammad and upon the family of Muhammad, as You sent peace upon Ibrahim and upon the family of Ibrahim; indeed, You are Praiseworthy and Glorious. O Allah, bless Muhammad and the family of Muhammad, as You blessed Ibrahim and the family of Ibrahim; indeed, You are Praiseworthy and Glorious.",
+            instructionMen = "Recite only in the final sitting (Qa'dah Akhirah) immediately after Tashahhud.",
+            instructionWomen = "Recite only in the final sitting (Qa'dah Akhirah) immediately after Tashahhud.",
+            reference = "Sahih al-Bukhari 3370; Sahih Muslim 406"
+        ),
+        NamazStep(
+            id = "dua_masura",
+            stepNumber = 15,
+            title = "Dua after Durood",
+            urduTitle = "دعائے ماثورہ",
+            posture = NamazPosture.TASHAHHUD,
+            ruling = NamazRuling.SUNNAH,
+            arabic = "اللَّهُمَّ إِنِّي ظَلَمْتُ نَفْسِي ظُلْمًا كَثِيرًا وَلَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ، فَاغْفِرْ لِي مَغْفِرَةً مِّنْ عِنْدِكَ وَارْحَمْنِي، إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ",
+            romanUrdu = "Allahumma inni zalamtu nafsi zulman katheeran wa la yaghfirudh-dhunuba illa Anta, faghfir li maghfiratan min 'indika warhamni, innaka Antal-Ghafoorur-Raheem.",
+            urdu = "اے اللہ! بے شک میں نے اپنی جان پر بہت ظلم کیا اور تیرے سوا کوئی گناہ معاف نہیں کر سکتا، پس تو اپنی خاص بخشش سے مجھے بخش دے اور مجھ پر رحم فرما، بے شک تو بڑا بخشنے والا نہایت رحم کرنے والا ہے۔",
+            english = "O Allah, I have greatly wronged my own soul, and none forgives sins except You. So grant me forgiveness from Yourself and have mercy on me. Indeed, You are the Oft-Forgiving, Most Merciful.",
+            instructionMen = "Recite in the final sitting after Durood-e-Ibrahimi. You may also recite Rabbij'alni muqeem-as-salah (Surah Ibrahim 14:40–41).",
+            instructionWomen = "Recite softly in the final sitting after Durood-e-Ibrahimi.",
+            reference = "Sahih al-Bukhari 834; Sahih Muslim 2705"
+        ),
+        NamazStep(
+            id = "salam",
+            stepNumber = 16,
+            title = "Salam (Concluding Greeting)",
+            urduTitle = "سلام پھیرنا",
+            posture = NamazPosture.SALAM,
+            ruling = NamazRuling.WAJIB,
+            arabic = "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ",
+            romanUrdu = "As-salamu 'alaykum wa rahmatullah",
+            urdu = "تم پر سلامتی ہو اور اللہ کی رحمت ہو۔",
+            english = "Peace and the mercy of Allah be upon you.",
+            instructionMen = "Turn your head gently to the right looking toward the right shoulder and say 'As-salamu alaykum wa rahmatullah', intending peace for angels and fellow worshippers. Then turn your head to the left looking toward the left shoulder and repeat.",
+            instructionWomen = "Perform Salam identically by turning the head calmly to the right and then to the left, keeping the scarf/veil settled.",
+            reference = "Sahih Muslim 582; Sunan Abi Dawud 996"
+        ),
+        NamazStep(
+            id = "dua_qunoot",
+            stepNumber = 17,
+            title = "Dua-e-Qunoot (Witr Only)",
+            urduTitle = "دعائے قنوت (صرف وتر میں)",
+            posture = NamazPosture.QIYAM_FOLDED,
+            ruling = NamazRuling.WAJIB,
+            arabic = "اللَّهُمَّ إِنَّا نَسْتَعِينُكَ وَنَسْتَغْفِرُكَ وَنُؤْمِنُ بِكَ وَنَتَوَكَّلُ عَلَيْكَ وَنُثْنِي عَلَيْكَ الْخَيْرَ، وَنَشْكُرُكَ وَلَا نَكْفُرُكَ، وَنَخْلَعُ وَنَتْرُكُ مَنْ يَّفْجُرُكَ.\nاللَّهُمَّ إِيَّاكَ نَعْبُدُ وَلَكَ نُصَلِّي وَنَسْجُدُ، وَإِلَيْكَ نَسْعَىٰ وَنَحْفِدُ، وَنَرْجُو رَحْمَتَكَ وَنَخْشَىٰ عَذَابَكَ، إِنَّ عَذَابَكَ بِالْكُفَّارِ مُلْحِقٌ",
+            romanUrdu = "Allahumma inna nasta'eenuka wa nastaghfiruka wa nu'minu bika wa natawakkalu 'alayka wa nuthnee 'alaykal-khayr, wa nashkuruka wa la nakfuruka, wa nakhla'u wa natruku man yafjuruk. Allahumma iyyaka na'budu wa laka nusalli wa nasjud, wa ilayka nas'a wa nahfid, wa narju rahmataka wa nakhsha 'adhabak, inna 'adhabaka bil-kuffari mulhiq.",
+            urdu = "اے اللہ! ہم تجھ سے مدد مانگتے ہیں، تجھ سے بخشش چاہتے ہیں، تجھ پر ایمان لاتے ہیں، تجھ پر بھروسہ کرتے ہیں، تیری خوب تعریف کرتے ہیں، تیرا شکر کرتے ہیں اور تیری ناشکری نہیں کرتے، اور ہم الگ کرتے اور چھوڑتے ہیں اس شخص کو جو تیری نافرمانی کرے۔ اے اللہ! ہم تیری ہی عبادت کرتے ہیں، تیرے لیے نماز پڑھتے اور سجدہ کرتے ہیں، تیری طرف دوڑتے اور خدمت کے لیے حاضر ہوتے ہیں، تیری رحمت کے امیدوار ہیں اور تیرے عذاب سے ڈرتے ہیں، بے شک تیرا عذاب کافروں کو پہنچنے والا ہے۔",
+            english = "O Allah, we seek Your help and Your forgiveness; we believe in You, rely upon You, and praise You in the best manner. We thank You and are not ungrateful to You; we cast off and forsake whoever disobeys You. O Allah, You alone we worship, to You we pray and prostrate, toward You we hasten and serve. We hope for Your mercy and fear Your punishment; indeed, Your punishment will overtake the disbelievers.",
+            instructionMen = "In the 3rd rakat of Witr, after finishing Surah Al-Fatihah and an additional Surah, raise both hands to the earlobes saying 'Allahu Akbar', fold them back below the navel, and recite Dua-e-Qunoot quietly before going into Ruku.",
+            instructionWomen = "Raise hands to shoulder level saying 'Allahu Akbar', fold them softly on the chest, and recite Dua-e-Qunoot quietly before Ruku.",
+            reference = "Musannaf Ibn Abi Shaybah 6965; Sunan al-Kubra al-Bayhaqi (Hanafi Witr)"
+        )
+    )
+
+    val byId: Map<String, NamazStep> = allSteps.associateBy { it.id }
+
+    fun getSteps(ids: List<String>): List<NamazStep> = ids.mapNotNull { byId[it] }
+}

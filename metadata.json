@@ -1,0 +1,6 @@
+{
+  "name": "Complete Namaz",
+  "description": "100% offline, zero-permission Islamic prayer guide featuring step-by-step Namaz (Men & Women, Hanafi method), Six Kalmas, Namaz-e-Janaza, Wuzu, Ghusl, Tayammum, Masnoon Duas, Ayat-ul-Kursi, Four Quls, Tasbeeh counter, and Islamic Glossary.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

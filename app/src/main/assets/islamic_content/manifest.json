@@ -1,0 +1,21 @@
+{
+  "appName": "Complete Namaz – Islamic Guide",
+  "packageName": "com.completenamaz.islamicguide",
+  "jurisprudence": "Hanafi (with comparative notes)",
+  "offline": true,
+  "requiresInternet": false,
+  "permissionsRequested": 0,
+  "bundledSections": {
+    "dailyPrayers": ["fajr", "zuhr", "asr", "maghrib", "isha"],
+    "rakatGuides": ["two_rakat", "three_rakat", "four_rakat"],
+    "specialPrayers": ["farz_guide", "sunnah_guide", "witr", "tahajjud", "ishraq_chasht", "jumuah", "eid"],
+    "genderGuides": ["mens_guide", "womens_guide"],
+    "kalmasCount": 6,
+    "janazaSteps": 7,
+    "purificationGuides": ["wuzu", "ghusl", "tayammum"],
+    "duasAndSurahs": 17,
+    "glossaryTerms": 31,
+    "tasbeehPresets": 6
+  },
+  "bundledFonts": ["amiri.ttf", "noto_nastaliq_urdu.ttf", "playfair_display.ttf", "plus_jakarta_sans.ttf"]
+}
