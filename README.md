@@ -1,42 +1,60 @@
 # Complete Namaz – Islamic Guide
 
-A native Android (Kotlin + Jetpack Compose) offline Islamic prayer guide designed for zero permissions, zero ads, zero tracking, and complete offline reliability.
+A native Android (Kotlin + Jetpack Compose) offline Islamic prayer guide featuring luxury emerald-and-gold design, smooth animations, **zero permissions**, **zero ads**, **zero internet**, and built-in **permission-free on-device Text-to-Speech** speaker buttons.
 
-## Core Specs
-- **App Name:** Complete Namaz (`Complete Namaz – Islamic Guide` in Play listing — 30 chars max recommended: `Complete Namaz: Islamic Guide`)
-- **Application ID / Package:** `com.completenamaz.islamicguide`
-- **Source Namespace:** `com.example` (keeps Gradle R-class structure intact)
-- **Language / UI:** Kotlin + Jetpack Compose + Material 3
-- **Architecture:** MVVM + Repository + immutable Domain Models
-- **Offline Storage:** Bundled Kotlin data models + local fonts (`res/font/`) + local drawables (`res/drawable/`) + Jetpack DataStore Preferences (private internal storage)
-- **Permissions:** ZERO (verified against merged manifest)
-- **Fonts Bundled Locally:** Amiri (Arabic Naskh), Noto Nastaliq Urdu, Playfair Display, Plus Jakarta Sans
+## Quick Overview
+- **App Name:** Complete Namaz (`Complete Namaz: Islamic Guide` for Play Store)
+- **Package Name (`applicationId`):** `com.completenamaz.islamicguide`
+- **Tech Stack:** Kotlin • Jetpack Compose • Material 3 • Navigation Compose • DataStore Preferences • On-device `TextToSpeech`
+- **Permissions Requested:** **ZERO** (no `INTERNET`, no runtime permissions; verified via Robolectric test)
+- **Bundled Offline Fonts:** `Amiri` (Arabic Naskh), `Noto Nastaliq Urdu`, `Playfair Display`, `Plus Jakarta Sans`
 
-## Sections Included
-- **Complete Namaz Guide:** Five daily prayers (Fajr, Zuhr, Asr, Maghrib, Isha), 2/3/4 Rakat guides, Farz, Sunnah & Nafl, Witr (Hanafi), Tahajjud, Ishraq & Chasht, Jumu'ah, Eid (Hanafi), Men's & Women's posture guides with vector Canvas posture illustrations.
-- **Namaz Rules:** Sharaait (7 Conditions), Farz (6 Pillars), Wajibat (Hanafi), Sunnatein, Mufsidat.
-- **Six Kalmas:** Tayyab, Shahadat, Tamjeed, Tauheed, Astaghfar, Radde Kufr (Arabic RTL, Urdu Nastaliq RTL, Roman Urdu, English, explanation).
-- **Namaz-e-Janaza (Hanafi):** Complete 4-Takbeer method including Niyyat, Sana, Durood-e-Ibrahimi, Adult Male/Female dua, Minor Boy dua, Minor Girl dua, and Salam.
-- **Purification:** Wuzu, Ghusl, and Tayammum with Fard/Sunnah breakdown & nullifiers.
-- **Duas & Quranic Protection:** Ayat-ul-Kursi, Four Quls (Al-Kafirun, Al-Ikhlas, Al-Falaq, An-Nas), and daily Masnoon supplications with offline search and bookmarks.
-- **Digital Tasbeeh Counter:** Tactile emerald/gold animated dial with preset Zikr, targets (33/34/99/100), haptics, and persistent lifetime count.
-- **Islamic Glossary, Favorites & Settings:** Theme (Light/Dark/System), Men/Women posture toggle, script toggles, font scale slider with live Arabic preview, Privacy Policy, and About.
+## Clean Project & Release Folder Structure
+```text
+CompleteNamaz/
+├── app/                                  # Complete Android Studio app module (source, res, assets, tests)
+├── Google_Play_Release/                  # Ready-to-upload Play Console kit (SORTED)
+│   ├── README_PLAY_CONSOLE_GUIDE.md      # Exact step-by-step Play Console clicks & selections
+│   ├── 01_App_Icon/                      # ic_play_store_512.png (512×512 PNG)
+│   ├── 02_Feature_Graphic/               # feature_graphic_1024x500.png (1024×500 PNG)
+│   ├── 03_Screenshots/                   # Checklist for capturing 8 real screenshots
+│   ├── 04_Store_Text/                    # Copy-paste short/full descriptions & release notes
+│   ├── 05_Privacy_And_Policy/            # Privacy Policy & exact Data Safety form answers
+│   └── 06_Scholarly_Review/              # Qualified Islamic scholar review checklist
+├── Release/                              # Build & signing folders (SORTED)
+│   ├── README_BUILD_AND_SIGN.md          # Keystore, signing & Play upload instructions
+│   ├── 01_Debug_Testing/                 # CompleteNamaz-debug.apk (28 MB) & .aab (22 MB)
+│   ├── 02_Signed_Release_AAB/            # Place final signed release .aab here
+│   ├── 03_Signed_Release_APK/            # Place final signed release .apk here
+│   ├── 04_Upload_Keystore/               # Keep your private .jks safely here (never commit!)
+│   └── 05_R8_Mapping/                    # Place release mapping.txt here
+└── README.md                             # You are here
+```
 
-## Build & Verification Commands
+## Features Included
+- **Complete Namaz Guide (Hanafi):** Fajr, Zuhr, Asr, Maghrib, Isha, 2/3/4 Rakats, Farz, Sunnah, Witr, Nafl, Tahajjud, Ishraq & Chasht, Jumu'ah, Eid, Men's & Women's posture guides with vector posture illustrations.
+- **Namaz Rules:** Sharaait, Farz, Wajibat, Sunnatein, and Mufsidat.
+- **Six Kalmas:** Full RTL Arabic, Nastaliq Urdu, Roman Urdu, English, and explanations.
+- **Namaz-e-Janaza (Hanafi):** 4-Takbeer method with Niyyat, Sana, Durood-e-Ibrahimi, adult male/female dua, minor boy dua, minor girl dua, and Salam.
+- **Wuzu, Ghusl & Tayammum:** Fard essentials, complete steps, and nullifiers.
+- **Ayat-ul-Kursi, Four Quls & Daily Duas:** Searchable offline library with bookmarks.
+- **Zero-Permission Offline Speaker:** Animated speaker button next to Arabic, Urdu, and English wordings using Android's built-in on-device Text-to-Speech engine.
+- **Digital Tasbeeh Counter:** Tactile emerald/gold animated dial with dual rotating mandalas, pulse ripple, rolling digits, preset Zikr, and persistent lifetime counts.
+- **Islamic Glossary, Favorites & Settings:** Light/Dark/System themes, Men/Women default posture, script toggles, font scale slider, Privacy Policy, and About.
+
+## Build & Test Commands
 ```bash
-# Debug build
-./gradlew :app:assembleDebug
-
-# Run local JVM / Robolectric unit tests (including zero-permission check)
+# Run Robolectric unit tests (including zero-permission check)
 ./gradlew :app:testDebugUnitTest
 
-# Release App Bundle (configure keystore env vars first — see Release/SIGNING_INSTRUCTIONS.md)
+# Build debug APK & AAB for device testing
+./gradlew :app:assembleDebug :app:bundleDebug
+
+# Build signed release AAB (set KEYSTORE_PATH, STORE_PASSWORD, KEY_PASSWORD first)
 ./gradlew :app:bundleRelease
 ```
 
-## Religious Accuracy Notice
-Please complete the review checklist in `app/src/main/assets/references/scholarly_verification_checklist.md` with a qualified Islamic scholar before public release.
-
-## Artifacts Status
-- Android Studio project source, bundled offline fonts, artwork, adaptive icons, Play Store 512×512 icon, and 1024×500 feature graphic are created in this workspace.
-- **Note:** Genuine 8+ device screenshots, final production upload keystore (`.jks`), and Play-signed release `.aab`/`.apk` must be generated locally in Android Studio / secure signing environment (see `Release/SIGNING_INSTRUCTIONS.md` and `Google_Play_Release/PLAY_STORE_PACKAGE.md`).
+## Where to Start Next
+1. Open **`Google_Play_Release/README_PLAY_CONSOLE_GUIDE.md`** for exact step-by-step Play Console upload instructions.
+2. Open **`Release/README_BUILD_AND_SIGN.md`** for signing your final release `.aab`/`.apk`.
+3. Have a qualified Islamic scholar review **`Google_Play_Release/06_Scholarly_Review/scholarly_verification_checklist.md`** before publishing publicly.

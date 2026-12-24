@@ -1,0 +1,12 @@
+<en-US>
+Initial release of Complete Namaz: Islamic Guide (v1.0)
+• 100% offline, zero-permission Islamic prayer companion
+• Complete step-by-step Namaz guide (Men & Women, Hanafi method)
+• All Six Kalmas with Arabic RTL, Urdu Nastaliq, Roman Urdu & English
+• Complete Namaz-e-Janaza (adult & minor child duas)
+• Wuzu, Ghusl & Tayammum guides
+• Ayat-ul-Kursi, Four Quls & daily Masnoon Duas with search & bookmarks
+• Zero-permission offline speaker buttons (on-device Text-to-Speech)
+• Animated Digital Tasbeeh counter with local persistence
+• Light, Dark & System themes with adjustable Arabic font size
+</en-US>
